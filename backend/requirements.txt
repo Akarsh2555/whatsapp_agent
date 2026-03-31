@@ -1,0 +1,13 @@
+fastapi[all]
+uvicorn
+supabase
+pinecone-client
+openai
+langchain
+langchain-openai
+langchain-text-splitters
+beautifulsoup4
+requests
+pymupdf
+python-dotenv
+tiktoken
